@@ -1,0 +1,42 @@
+POST http://localhost:8080/api/seasons
+Content-Type: application/json
+
+{
+  "name": "2024/25",
+  "startDate": "2024-08-01",
+  "endDate": "2025-06-01"
+}
+
+###
+GET http://localhost:8080/api/seasons
+###
+GET http://localhost:8080/api/seasons/999
+###
+POST http://localhost:8080/api/auth/register
+Content-Type: application/json
+
+# Generated Token : "eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc3NTM5OTgxOSwiZXhwIjoxNzc1NDg2MjE5fQ.xg29AW84PL42kYYqZz2AW7geonoNpwtQADy-BhYvjeKURmdsAinDi1bqWF4NnfCd
+
+###
+POST http://localhost:8080/api/seasons
+Content-Type: application/json
+
+{
+  "name": "2024/25",
+  "startDate": "2024-08-01",
+  "endDate": "2025-06-01"
+}
+
+###
+POST http://localhost:8080/api/seasons
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc3NTM5OTgxOSwiZXhwIjoxNzc1NDg2MjE5fQ.xg29AW84PL42kYYqZz2AW7geonoNpwtQADy-BhYvjeKURmdsAinDi1bqWF4NnfCd
+
+{
+  "name": "2024/25",
+  "startDate": "2024-08-01",
+  "endDate": "2025-06-01"
+}
+
+###
+GET http://localhost:8080/api/players
